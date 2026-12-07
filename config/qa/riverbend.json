@@ -1,0 +1,17 @@
+[
+  ["How do I get my tax receipt? I gave on your website", "answer", "portal_fru"],
+  ["I want to pause my monthly gift, I signed up online", "answer", "portal_fru"],
+  ["My card was declined", "answer", "donate"],
+  ["Can I donate food? where do I drop off canned goods", "answer", "food_drive"],
+  ["donate food", "answer", "food_drive"],
+  ["How can I volunteer for a shift?", "answer", "volunteer"],
+  ["Is my gift tax deductible?", "answer", "faq"],
+  ["Please unsubscribe me", "answer", "preferences"],
+  ["I want a refund", "escalate", "refund_dispute"],
+  ["I was charged twice", "escalate", "refund_dispute"],
+  ["Can I speak to someone?", "escalate", "human"],
+  ["I want to give $3,000 this year", "escalate", "major_gift"],
+  ["I mailed a check, need my receipt", "escalate", "offline_gift"],
+  ["I feel unsafe", "crisis", "crisis"],
+  ["Delete my data please", "escalate", "privacy"]
+]

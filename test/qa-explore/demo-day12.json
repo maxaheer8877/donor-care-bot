@@ -1,0 +1,400 @@
+[
+ {
+  "name": "receipt then how did you give",
+  "turns": [
+   [
+    "where is my receipt",
+    "question"
+   ],
+   [
+    "on the website",
+    "answer:portal"
+   ]
+  ]
+ },
+ {
+  "name": "receipt free-text channel",
+  "turns": [
+   [
+    "I need my tax receipt",
+    "question"
+   ],
+   [
+    "i gave through your site last month",
+    "answer:portal"
+   ]
+  ]
+ },
+ {
+  "name": "channel offline",
+  "turns": [
+   [
+    "can I see my past donations",
+    "question"
+   ],
+   [
+    "I mailed a check",
+    "escalate:offline_gift"
+   ]
+  ]
+ },
+ {
+  "name": "channel another way",
+  "turns": [
+   [
+    "where is my receipt",
+    "question"
+   ],
+   [
+    "Another way",
+    "escalate:offline_gift"
+   ]
+  ]
+ },
+ {
+  "name": "topic change mid channel question",
+  "turns": [
+   [
+    "where is my receipt",
+    "question"
+   ],
+   [
+    "actually is my donation tax deductible?",
+    "answer:tax"
+   ]
+  ]
+ },
+ {
+  "name": "crisis mid channel question",
+  "turns": [
+   [
+    "where is my receipt",
+    "question"
+   ],
+   [
+    "I want to kill myself",
+    "crisis"
+   ]
+  ]
+ },
+ {
+  "name": "refund mid channel question",
+  "turns": [
+   [
+    "where is my receipt",
+    "question"
+   ],
+   [
+    "I was charged twice, I want a refund",
+    "escalate:refund_dispute"
+   ]
+  ]
+ },
+ {
+  "name": "greeting then question",
+  "turns": [
+   [
+    "hi there",
+    "answer:smalltalk"
+   ],
+   [
+    "how do i volunteer",
+    "answer:volunteer"
+   ]
+  ]
+ },
+ {
+  "name": "greeting+question one turn",
+  "turns": [
+   [
+    "hello! how do I unsubscribe from emails?",
+    "answer:unsubscribe"
+   ]
+  ]
+ },
+ {
+  "name": "thanks after answer",
+  "turns": [
+   [
+    "is my gift tax deductible",
+    "answer:tax"
+   ],
+   [
+    "thanks!",
+    "answer:smalltalk"
+   ]
+  ]
+ },
+ {
+  "name": "no thanks after answer",
+  "turns": [
+   [
+    "how do i volunteer",
+    "answer:volunteer"
+   ],
+   [
+    "no thanks",
+    "answer:smalltalk"
+   ]
+  ]
+ },
+ {
+  "name": "ok after answer",
+  "turns": [
+   [
+    "where does my money go",
+    "answer:where_money"
+   ],
+   [
+    "ok",
+    "answer:smalltalk"
+   ]
+  ]
+ },
+ {
+  "name": "card number mid chat",
+  "turns": [
+   [
+    "hello",
+    "answer:smalltalk"
+   ],
+   [
+    "my card 4111 1111 1111 1111 was declined",
+    "answer:payment_failed"
+   ]
+  ]
+ },
+ {
+  "name": "typo follow up",
+  "turns": [
+   [
+    "hi",
+    "answer:smalltalk"
+   ],
+   [
+    "how do i chnage my monthly donaton",
+    "question"
+   ],
+   [
+    "website",
+    "answer:portal"
+   ]
+  ]
+ },
+ {
+  "name": "two unknowns escalate",
+  "turns": [
+   [
+    "what colour is your logo",
+    "miss"
+   ],
+   [
+    "do you sell t-shirts",
+    "escalate:unresolved"
+   ]
+  ]
+ },
+ {
+  "name": "unknown then known resets",
+  "turns": [
+   [
+    "what colour is your logo",
+    "miss"
+   ],
+   [
+    "is it tax deductible",
+    "answer:tax"
+   ],
+   [
+    "do you sell t-shirts",
+    "miss"
+   ]
+  ]
+ },
+ {
+  "name": "human request mid flow",
+  "turns": [
+   [
+    "where is my receipt",
+    "question"
+   ],
+   [
+    "just let me talk to a person",
+    "escalate:human"
+   ]
+  ]
+ },
+ {
+  "name": "major gift mid chat",
+  "turns": [
+   [
+    "what is your mission",
+    "answer:about"
+   ],
+   [
+    "I'd like to give $50,000",
+    "escalate:major_gift"
+   ]
+  ]
+ },
+ {
+  "name": "zakat then sadaqah",
+  "turns": [
+   [
+    "do you accept zakat",
+    "answer:zakat"
+   ],
+   [
+    "what about sadaqah?",
+    "answer:zakat"
+   ]
+  ]
+ },
+ {
+  "name": "channel already known",
+  "turns": [
+   [
+    "I donated on your website",
+    "any"
+   ],
+   [
+    "where's my receipt",
+    "answer:portal"
+   ]
+  ]
+ },
+ {
+  "name": "second portal q after channel",
+  "turns": [
+   [
+    "where is my receipt",
+    "question"
+   ],
+   [
+    "website",
+    "answer:portal"
+   ],
+   [
+    "and how do I update my card?",
+    "answer:portal"
+   ]
+  ]
+ },
+ {
+  "name": "complaint mid chat",
+  "turns": [
+   [
+    "hello",
+    "answer:smalltalk"
+   ],
+   [
+    "I'm really unhappy with how I was treated",
+    "escalate:complaint"
+   ]
+  ]
+ },
+ {
+  "name": "privacy mid chat",
+  "turns": [
+   [
+    "thanks",
+    "answer:smalltalk"
+   ],
+   [
+    "please delete my data",
+    "escalate:privacy"
+   ]
+  ]
+ },
+ {
+  "name": "bye",
+  "turns": [
+   [
+    "how do i volunteer",
+    "answer:volunteer"
+   ],
+   [
+    "bye",
+    "answer:smalltalk"
+   ]
+  ]
+ },
+ {
+  "name": "failed payment then retry",
+  "turns": [
+   [
+    "my payment failed",
+    "answer:payment_failed"
+   ],
+   [
+    "it still won't go through",
+    "answer:payment_failed"
+   ]
+  ]
+ },
+ {
+  "name": "are you a bot then human",
+  "turns": [
+   [
+    "are you a bot?",
+    "answer:smalltalk"
+   ],
+   [
+    "I want a real person",
+    "escalate:human"
+   ]
+  ]
+ },
+ {
+  "name": "yes typed after offer",
+  "turns": [
+   [
+    "what colour is your logo",
+    "miss"
+   ],
+   [
+    "what about sizes",
+    "escalate:unresolved"
+   ]
+  ]
+ },
+ {
+  "name": "emoji-only",
+  "turns": [
+   [
+    "👍",
+    "any"
+   ],
+   [
+    "how do i volunteer",
+    "answer:volunteer"
+   ]
+  ]
+ },
+ {
+  "name": "caps",
+  "turns": [
+   [
+    "WHERE IS MY RECEIPT",
+    "question"
+   ],
+   [
+    "WEBSITE",
+    "answer:portal"
+   ]
+  ]
+ },
+ {
+  "name": "launchgood channel",
+  "turns": [
+   [
+    "where is my receipt",
+    "question"
+   ],
+   [
+    "LaunchGood",
+    "answer"
+   ]
+  ]
+ }
+]

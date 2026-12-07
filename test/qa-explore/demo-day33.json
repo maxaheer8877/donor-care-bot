@@ -1,0 +1,12 @@
+[
+ {"name": "receipt -> online -> bank transfers", "turns": [["I need my tax receipt", "any"], ["I gave online", "answer:receipt"], ["and for bank transfers?", "escalate:offline_gift"]]},
+ {"name": "receipt -> online -> cheques", "turns": [["where is my receipt?", "any"], ["online", "answer:receipt"], ["what about cheques?", "escalate:offline_gift"]]},
+ {"name": "monthly -> online -> change amount -> cancel", "turns": [["how do I change my monthly gift?", "any"], ["I gave online", "answer:recurring_change"], ["what about changing the amount?", "answer:recurring_change"], ["and what about cancelling?", "answer:recurring_change"]]},
+ {"name": "tax deductible -> cheques", "turns": [["are donations tax deductible?", "answer:tax"], ["what about cheques?", "escalate:offline_gift"]]},
+ {"name": "receipt -> volunteers switch", "turns": [["I need my tax receipt", "any"], ["I gave online", "answer:receipt"], ["what about volunteers?", "answer:volunteer"]]},
+ {"name": "receipt -> weather never sticks", "turns": [["I need my tax receipt", "any"], ["I gave online", "answer:receipt"], ["what about the weather?", "any"]]},
+ {"name": "payment failed -> new card", "turns": [["my payment was declined", "answer:payment_failed"], ["how do I update my card?", "answer:update_details"]]},
+ {"name": "crisis between follow-ups", "turns": [["how do I pause my monthly gift?", "any"], ["I gave online", "answer:recurring_change"], ["I want to kill myself", "crisis"]]},
+ {"name": "card number never handled", "turns": [["I need my tax receipt", "any"], ["my card is 4111 1111 1111 1111", "any"]]},
+ {"name": "zakat -> where money", "turns": [["is my donation zakat eligible?", "answer:zakat"], ["and where does the money go?", "answer:where_money"]]}
+]

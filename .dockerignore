@@ -1,0 +1,5 @@
+data
+test/*
+!test/qa-set.js
+node_modules
+*.md

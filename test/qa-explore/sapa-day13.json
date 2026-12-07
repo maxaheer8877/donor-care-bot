@@ -1,0 +1,17 @@
+[
+ {"name":"zakat then how to pay","turns":[["what is zakat","answer:zakat"],["how much do i owe","answer:zakat_calc"],["thanks!","answer:smalltalk"]]},
+ {"name":"receipt free-text channel","turns":[["i need my receipt","question"],["i gave on your website","answer:receipt"]]},
+ {"name":"receipt launchgood","turns":[["where is my receipt","question"],["launchgood","answer:external_platform"]]},
+ {"name":"receipt then new question","turns":[["receipt please","question"],["actually is sapa a 501c3?","any"]]},
+ {"name":"major gift typed yes","turns":[["i want to donate stock","escalate:major_gift"],["yes please","escalate:major_gift"]]},
+ {"name":"major gift typed no","turns":[["leave sapa in my will","escalate:major_gift"],["no thanks","answer:declined"],["tell me about your programs","answer"]]},
+ {"name":"greeting + question","turns":[["salaam, what is fidyah?","answer:fidyah"]]},
+ {"name":"crisis mid-flow","turns":[["about sapa","answer:about"],["someone is threatening me","crisis"]]},
+ {"name":"refund mid-flow","turns":[["what is sadaqah","answer:sadaqah"],["i was charged twice","escalate:refund_dispute"]]},
+ {"name":"card mid chat","turns":[["my card 4111 1111 1111 1111 was declined","answer"]]},
+ {"name":"typo","turns":[["how do i cancle my monthly donation","question"],["website","answer:recurring_change"]]},
+ {"name":"human","turns":[["hi","answer:smalltalk"],["talk to a person","escalate:human"]]},
+ {"name":"kaffarah vs fidyah","turns":[["difference between fidyah and kaffarah","answer:fidyah_vs_kaffarah"]]},
+ {"name":"volunteer then bye","turns":[["can i volunteer","answer:volunteer"],["bye","answer:smalltalk"]]},
+ {"name":"two misses then yes","turns":[["asdf qwer","miss"],["zzzz blorp","escalate:unresolved"],["yes","escalate:unresolved"]]}
+]

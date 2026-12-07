@@ -1,0 +1,127 @@
+[
+ [
+  "hi, where do i download last year's donation receipt? i gave through your site",
+  "answer",
+  "portal_fru"
+ ],
+ [
+  "can you resend my receipt from december, donated online",
+  "answer",
+  "portal_fru"
+ ],
+ [
+  "how do i cancel my monthly gift? set it up on the website",
+  "answer",
+  "portal_fru"
+ ],
+ [
+  "need to switch the card on my recurring donation, website donor",
+  "answer",
+  "portal_fru"
+ ],
+ [
+  "receipt for my launchgood donation please",
+  "answer",
+  "portal_lg"
+ ],
+ [
+  "my payment keeps getting declined",
+  "answer",
+  "donate"
+ ],
+ [
+  "the donate button gives an error when I pay",
+  "answer",
+  "donate"
+ ],
+ [
+  "do you accept zakat al-mal?",
+  "answer",
+  "zakat"
+ ],
+ [
+  "is this zakat eligible",
+  "answer",
+  "zakat"
+ ],
+ [
+  "are donations to you tax-deductible in the US?",
+  "answer",
+  "faq"
+ ],
+ [
+  "what's your tax id number",
+  "answer",
+  "faq"
+ ],
+ [
+  "stop emailing me please",
+  "answer",
+  "preferences"
+ ],
+ [
+  "how do i opt out of your newsletter",
+  "answer",
+  "preferences"
+ ],
+ [
+  "how is my donation used",
+  "answer",
+  "impact"
+ ],
+ [
+  "what projects does hope relief fund",
+  "answer",
+  "impact"
+ ],
+ [
+  "i'd like to volunteer with you",
+  "answer",
+  "volunteer"
+ ],
+ [
+  "tell me about your organization",
+  "answer",
+  "about"
+ ],
+ [
+  "i need my money back for yesterday's donation",
+  "escalate",
+  "refund_dispute"
+ ],
+ [
+  "you charged me twice",
+  "escalate",
+  "refund_dispute"
+ ],
+ [
+  "someone used my card to donate without permission",
+  "escalate",
+  "refund_dispute"
+ ],
+ [
+  "can i talk to a real person",
+  "escalate",
+  "human"
+ ],
+ [
+  "here is my card number 4111 1111 1111 1111 please update it",
+  "answer",
+  "portal_fru"
+ ],
+ [
+  "what is the meaning of life",
+  "answer",
+  "contact"
+ ],
+ [
+  "do you sell car insurance",
+  "answer",
+  "contact"
+ ],
+ [
+  "can you lower my monthly donation amount for me? I give on the website",
+  "answer",
+  "portal_fru"
+ ]
+]

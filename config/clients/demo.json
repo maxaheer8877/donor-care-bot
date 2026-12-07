@@ -1,0 +1,407 @@
+{
+  "client_id": "demo",
+  "org_name": "Hope Relief Foundation",
+  "bot_name": "Noor",
+  "greeting": "Hi, I'm Noor from Hope Relief Foundation. How can I help with your donation today?",
+  "primary_color": "#2A6199",
+  "accent_color": "#4FC2A3",
+  "position": "bottom-right",
+  "logo_url": "",
+  "show_powered_by": true,
+  "timezone": "America/New_York",
+  "business_hours": {
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "start": 9,
+    "end": 17
+  },
+  "major_gift_threshold": 5000,
+  "dcm": {
+    "name": "Donor Care Manager",
+    "email": "donorcare@hoperelief.example.org",
+    "slack_webhook_env": "DEMO_SLACK_WEBHOOK"
+  },
+  "backup": {
+    "name": "Backup",
+    "email": "backup@hoperelief.example.org"
+  },
+  "allowed_domains": [
+    "hoperelief.example.org",
+    "launchgood.com"
+  ],
+  "quick_replies": [
+    "My receipt",
+    "Change my monthly gift",
+    "Did my donation go through?",
+    "Talk to a person"
+  ],
+  "_note": "Generic demo nonprofit. Swap domain, links, KB and contacts per client.",
+  "links": {
+    "portal_fru": {
+      "title": "Open my donor account",
+      "url": "https://donors.hoperelief.example.org",
+      "summary": "Online donor account: history, receipts, monthly gift changes, card updates",
+      "title_ar": "فتح حساب المتبرع"
+    },
+    "portal_lg": {
+      "title": "Open my LaunchGood account",
+      "url": "https://www.launchgood.com/login",
+      "summary": "LaunchGood account for gifts made on LaunchGood",
+      "title_ar": "فتح حسابي على لانش غود"
+    },
+    "donate": {
+      "title": "Donate",
+      "url": "https://hoperelief.example.org/donate",
+      "summary": "Main donation page",
+      "title_ar": "تبرع"
+    },
+    "zakat": {
+      "title": "Give Zakat",
+      "url": "https://hoperelief.example.org/zakat",
+      "summary": "Zakat giving page",
+      "title_ar": "ادفع الزكاة"
+    },
+    "faq": {
+      "title": "Donor FAQ",
+      "url": "https://hoperelief.example.org/faq",
+      "summary": "Tax, receipts and giving FAQ",
+      "title_ar": "الأسئلة الشائعة للمتبرعين"
+    },
+    "about": {
+      "title": "About us",
+      "url": "https://hoperelief.example.org/about",
+      "summary": "Mission and programs",
+      "title_ar": "من نحن"
+    },
+    "impact": {
+      "title": "Our impact",
+      "url": "https://hoperelief.example.org/impact",
+      "summary": "Where donations go, programs and updates",
+      "title_ar": "أثرنا"
+    },
+    "volunteer": {
+      "title": "Volunteer",
+      "url": "https://hoperelief.example.org/volunteer",
+      "summary": "Volunteer sign-up",
+      "title_ar": "تطوع معنا"
+    },
+    "contact": {
+      "title": "Contact us",
+      "url": "https://hoperelief.example.org/contact",
+      "summary": "Contact page",
+      "title_ar": "اتصل بنا"
+    },
+    "preferences": {
+      "title": "Email preferences",
+      "url": "https://hoperelief.example.org/email-preferences",
+      "summary": "Unsubscribe or change email preferences",
+      "title_ar": "تفضيلات البريد"
+    }
+  },
+  "kb": [
+    {
+      "id": "history",
+      "intent": "history",
+      "keywords": [
+        "history",
+        "past donations",
+        "see my donations",
+        "view my donations",
+        "show my donations",
+        "show me my donations",
+        "all my donations",
+        "list of my donations",
+        "my donations so far",
+        "how much have i given",
+        "donation record",
+        "statement"
+      ],
+      "answer": "You can see every gift you've made in your donor account.",
+      "link": "portal",
+      "keywords_ar": [
+        "سجل تبرعاتي",
+        "تبرعاتي السابقة",
+        "كشف حساب"
+      ],
+      "answer_ar": "يمكنك رؤية كل تبرعاتك في حساب المتبرع الخاص بك."
+    },
+    {
+      "id": "receipt",
+      "intent": "receipt",
+      "keywords": [
+        "receipt",
+        "tax summary",
+        "annual statement",
+        "tax letter",
+        "year end",
+        "year-end",
+        "letter confirming",
+        "confirmation letter",
+        "donation letter"
+      ],
+      "answer": "You can download any receipt or your annual tax summary from your donor account, under Receipts.",
+      "link": "portal",
+      "keywords_ar": [
+        "إيصال",
+        "ايصال",
+        "الإيصال",
+        "وصل",
+        "كشف ضريبي"
+      ],
+      "answer_ar": "يمكنك تنزيل أي إيصال أو الملخص الضريبي السنوي من حساب المتبرع، في قسم الإيصالات."
+    },
+    {
+      "id": "recurring_change",
+      "intent": "recurring_change",
+      "keywords": [
+        "monthly",
+        "recurring",
+        "change amount",
+        "pause",
+        "cancel",
+        "stop my donation",
+        "stop donating",
+        "subscription",
+        "donation amount",
+        "change my donation",
+        "change my gift",
+        "lower my donation",
+        "increase my donation"
+      ],
+      "answer": "You can pause, change or cancel your monthly gift yourself in your donor account. Pausing is also an option if you'd like a break.",
+      "link": "portal",
+      "keywords_ar": [
+        "شهري",
+        "الشهري",
+        "إيقاف",
+        "ايقاف",
+        "إلغاء",
+        "الغاء",
+        "تبرع متكرر"
+      ],
+      "answer_ar": "يمكنك إيقاف أو تعديل أو إلغاء تبرعك الشهري بنفسك من حساب المتبرع. الإيقاف المؤقت خيار متاح أيضا."
+    },
+    {
+      "id": "update_details",
+      "intent": "update_details",
+      "keywords": [
+        "update card",
+        "new card",
+        "change card",
+        "expired card",
+        "update address",
+        "change email",
+        "update email",
+        "payment method",
+        "update my card",
+        "change my card",
+        "update my payment",
+        "change my payment method",
+        "update my address"
+      ],
+      "answer": "You can update your card, email or address in your donor account under Settings.",
+      "link": "portal",
+      "keywords_ar": [
+        "تحديث البطاقة",
+        "بطاقة جديدة",
+        "تغيير البريد",
+        "تحديث العنوان"
+      ],
+      "answer_ar": "يمكنك تحديث بطاقتك أو بريدك أو عنوانك من حساب المتبرع في الإعدادات."
+    },
+    {
+      "id": "gift_status",
+      "intent": "gift_status",
+      "keywords": [
+        "go through",
+        "went through",
+        "did my donation",
+        "didn't get a receipt",
+        "no receipt",
+        "confirm my donation",
+        "was i charged"
+      ],
+      "answer": "Please check your email (including spam) for a receipt sent right after your gift. You can also check your donor account. If it's not in either, I can pass this to our team.",
+      "link": "portal",
+      "keywords_ar": [
+        "هل وصل تبرعي",
+        "هل تم التبرع",
+        "لم يصلني إيصال",
+        "لم يصلني ايصال"
+      ],
+      "answer_ar": "يرجى التحقق من بريدك الإلكتروني (بما في ذلك الرسائل غير المرغوب فيها) بحثا عن إيصال أرسل بعد تبرعك مباشرة. يمكنك أيضا التحقق من حساب المتبرع."
+    },
+    {
+      "id": "payment_failed",
+      "intent": "payment_failed",
+      "keywords": [
+        "declined",
+        "failed",
+        "error",
+        "won't go through",
+        "payment problem",
+        "card not working"
+      ],
+      "answer": "Card declines usually come from a billing address mismatch, a daily bank limit or an expired card. Please check those and try again, or try another card or PayPal.",
+      "link": "donate",
+      "keywords_ar": [
+        "رفض",
+        "مرفوضة",
+        "فشل الدفع",
+        "خطأ في الدفع"
+      ],
+      "answer_ar": "رفض البطاقة يحدث غالبا بسبب عدم تطابق عنوان الفوترة أو حد البنك اليومي أو انتهاء البطاقة. يرجى التحقق والمحاولة مرة أخرى أو استخدام بطاقة أخرى."
+    },
+    {
+      "id": "zakat",
+      "intent": "zakat",
+      "keywords": [
+        "zakat",
+        "zakah",
+        "sadaqah",
+        "sadaqa"
+      ],
+      "answer": "You can give Zakat or Sadaqah through our dedicated page. For questions on your personal Zakat obligation, please consult a scholar you trust.",
+      "link": "zakat",
+      "keywords_ar": [
+        "زكاة",
+        "الزكاة",
+        "صدقة",
+        "الصدقة"
+      ],
+      "answer_ar": "يمكنك دفع الزكاة أو الصدقة عبر صفحتنا المخصصة. لأسئلة حول زكاتك الشخصية، يرجى استشارة عالم تثق به."
+    },
+    {
+      "id": "tax",
+      "intent": "tax",
+      "keywords": [
+        "tax deductible",
+        "tax-deductible",
+        "501",
+        "ein",
+        "charity number",
+        "deduct",
+        "tax id",
+        "tax number",
+        "registration number",
+        "deductible"
+      ],
+      "answer": "Our donor FAQ covers tax deductibility and our registration details.",
+      "link": "faq",
+      "keywords_ar": [
+        "خصم ضريبي",
+        "معفى من الضرائب",
+        "الرقم الضريبي"
+      ],
+      "answer_ar": "تجيب صفحة الأسئلة الشائعة عن الخصم الضريبي وبيانات تسجيلنا."
+    },
+    {
+      "id": "unsubscribe",
+      "intent": "unsubscribe",
+      "keywords": [
+        "unsubscribe",
+        "stop emails",
+        "too many emails",
+        "email preferences",
+        "opt out",
+        "stop emailing",
+        "stop the emails",
+        "stop your emails",
+        "no more emails",
+        "emailing me",
+        "stop sending",
+        "newsletter",
+        "email list",
+        "mailing list"
+      ],
+      "answer": "You can unsubscribe or choose which emails you get here.",
+      "link": "preferences",
+      "keywords_ar": [
+        "إلغاء الاشتراك",
+        "الغاء الاشتراك",
+        "رسائل كثيرة"
+      ],
+      "answer_ar": "يمكنك إلغاء الاشتراك أو اختيار الرسائل التي تصلك من هنا."
+    },
+    {
+      "id": "where_money",
+      "intent": "general",
+      "keywords": [
+        "where does my money",
+        "where does the money",
+        "how is it used",
+        "impact",
+        "programs",
+        "what do you do",
+        "how is my donation used",
+        "donation used",
+        "what projects",
+        "projects",
+        "what do you fund",
+        "fund"
+      ],
+      "answer": "Here's how your support is put to work.",
+      "link": "impact",
+      "keywords_ar": [
+        "أين تذهب",
+        "اين تذهب",
+        "برامجكم",
+        "مشاريعكم"
+      ],
+      "answer_ar": "إليك كيف نستخدم دعمك."
+    },
+    {
+      "id": "volunteer",
+      "intent": "general",
+      "keywords": [
+        "volunteer",
+        "volunteers",
+        "help out",
+        "get involved"
+      ],
+      "answer": "You can sign up to volunteer here.",
+      "link": "volunteer",
+      "keywords_ar": [
+        "تطوع",
+        "التطوع"
+      ],
+      "answer_ar": "يمكنك التسجيل للتطوع من هنا."
+    },
+    {
+      "id": "about",
+      "intent": "general",
+      "keywords": [
+        "who are you",
+        "about us",
+        "mission",
+        "what is this charity",
+        "about your organization",
+        "your organization",
+        "about hope relief",
+        "tell me about you"
+      ],
+      "answer": "You can read about our mission and work here.",
+      "link": "about",
+      "keywords_ar": [
+        "من أنتم",
+        "من انتم",
+        "رسالتكم"
+      ],
+      "answer_ar": "يمكنك القراءة عن رسالتنا وعملنا هنا."
+    }
+  ],
+  "greeting_ar": "مرحبا، أنا نور من مؤسسة هوب للإغاثة. كيف يمكنني مساعدتك بخصوص تبرعك اليوم؟",
+  "quick_replies_ar": [
+    "إيصالي",
+    "تعديل تبرعي الشهري",
+    "هل وصل تبرعي؟",
+    "أريد التحدث مع شخص"
+  ],
+  "arabic_enabled": false,
+  "_ar_note": "Arabic is OFF for launch (arabic_enabled=false): bot and widget are English only. Arabic answers/titles/greeting/quick replies are kept as DRAFT for a later phase; set arabic_enabled=true once the client approves."
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Donor Care Bot - Email relay",
+    "active": false,
+    "nodes": [
+      { "id": "relay-webhook", "name": "Bot outbox webhook", "type": "n8n-nodes-base.webhook", "typeVersion": 2, "position": [0, 0],
+        "parameters": { "httpMethod": "POST", "path": "donor-care-email", "responseMode": "onReceived", "options": {} } },
+      { "id": "relay-guard", "name": "Only bot fields", "type": "n8n-nodes-base.if", "typeVersion": 2, "position": [240, 0],
+        "parameters": { "conditions": { "combinator": "and", "conditions": [
+          { "leftValue": "={{ $json.body.to }}", "rightValue": "@", "operator": { "type": "string", "operation": "contains" } },
+          { "leftValue": "={{ $json.body.subject }}", "rightValue": "", "operator": { "type": "string", "operation": "notEmpty" } } ] } } },
+      { "id": "relay-send", "name": "Send email", "type": "n8n-nodes-base.emailSend", "typeVersion": 2, "position": [480, 0],
+        "parameters": { "fromEmail": "={{ $env.DONOR_CARE_FROM || $json.body.from }}", "toEmail": "={{ $json.body.to }}", "subject": "={{ $json.body.subject }}", "emailFormat": "text", "text": "={{ $json.body.body }}", "options": {} },
+        "credentials": { "smtp": { "id": "PLUG_IN_SMTP_CREDENTIAL", "name": "Client SMTP / Gmail" } } }
+    ],
+    "connections": {
+      "Bot outbox webhook": { "main": [[{ "node": "Only bot fields", "type": "main", "index": 0 }]] },
+      "Only bot fields": { "main": [[{ "node": "Send email", "type": "main", "index": 0 }], []] }
+    },
+    "settings": {},
+    "_aeon_note": "Set the bot's EMAIL_WEBHOOK_URL to this workflow's production webhook URL. The bot retries 5 times then dead-letters. Plug in an SMTP/Gmail credential."
+  },
+  {
+    "name": "Donor Care Bot - Weekly report to Slack",
+    "active": false,
+    "nodes": [
+      { "id": "rep-cron", "name": "Every Monday 9am", "type": "n8n-nodes-base.scheduleTrigger", "typeVersion": 1, "position": [0, 0],
+        "parameters": { "rule": { "interval": [{ "field": "cronExpression", "expression": "0 9 * * 1" }] } } },
+      { "id": "rep-get", "name": "Get report", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4, "position": [240, 0],
+        "parameters": { "method": "GET", "url": "={{ $env.BOT_BASE_URL }}/admin/report/{{ $env.BOT_CLIENT_ID || 'demo' }}",
+          "sendHeaders": true, "headerParameters": { "parameters": [{ "name": "x-admin-key", "value": "={{ $env.BOT_ADMIN_KEY }}" }] }, "options": {} } },
+      { "id": "rep-slack", "name": "Post to Slack", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4, "position": [480, 0],
+        "parameters": { "method": "POST", "url": "={{ $env.SLACK_REPORT_WEBHOOK_URL }}", "sendBody": true, "specifyBody": "json", "jsonBody": "={{ JSON.stringify({ text: $json.text }) }}", "options": {} } }
+    ],
+    "connections": {
+      "Every Monday 9am": { "main": [[{ "node": "Get report", "type": "main", "index": 0 }]] },
+      "Get report": { "main": [[{ "node": "Post to Slack", "type": "main", "index": 0 }]] }
+    },
+    "settings": { "timezone": "America/New_York" },
+    "_aeon_note": "n8n env vars to plug in: BOT_BASE_URL, BOT_ADMIN_KEY (= bot ADMIN_KEY), BOT_CLIENT_ID, SLACK_REPORT_WEBHOOK_URL. Alternative without n8n: POST /admin/report/<client>/slack on the bot."
+  },
+  {
+    "name": "Donor Care Bot - CSAT replies to bot",
+    "active": false,
+    "nodes": [
+      { "id": "csat-imap", "name": "Donor Care inbox", "type": "n8n-nodes-base.emailReadImap", "typeVersion": 2, "position": [0, 0],
+        "parameters": { "mailbox": "INBOX", "postProcessAction": "read", "format": "simple", "options": { "customEmailConfig": "[\"UNSEEN\"]" } },
+        "credentials": { "imap": { "id": "PLUG_IN_IMAP_CREDENTIAL", "name": "Donor Care inbox (IMAP / Gmail app password)" } } },
+      { "id": "csat-guard", "name": "Only resolved? replies", "type": "n8n-nodes-base.if", "typeVersion": 2, "position": [240, 0],
+        "parameters": { "conditions": { "combinator": "and", "conditions": [
+          { "leftValue": "={{ $json.subject }}", "rightValue": "^(re|aw|sv|fw?d?):?\\s*.*was your request dc-\\d+ resolved", "operator": { "type": "string", "operation": "regex" } } ] }, "options": { "caseSensitive": false } } },
+      { "id": "csat-post", "name": "Post reply to bot", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4, "position": [480, 0],
+        "parameters": { "method": "POST", "url": "={{ $env.BOT_BASE_URL }}/api/csat",
+          "sendHeaders": true, "headerParameters": { "parameters": [{ "name": "x-csat-secret", "value": "={{ $env.BOT_CSAT_SECRET }}" }] },
+          "sendBody": true, "specifyBody": "json", "jsonBody": "={{ JSON.stringify({ from: $json.from, subject: $json.subject, text: $json.textPlain || $json.text || '' }) }}",
+          "options": { "response": { "response": { "neverError": true } } } } }
+    ],
+    "connections": {
+      "Donor Care inbox": { "main": [[{ "node": "Only resolved? replies", "type": "main", "index": 0 }]] },
+      "Only resolved? replies": { "main": [[{ "node": "Post reply to bot", "type": "main", "index": 0 }], []] }
+    },
+    "settings": {},
+    "_aeon_note": "Reads unread mail in the Donor Care inbox and forwards only replies to 'Was your request DC-... resolved?' to POST /api/csat. Plug in: IMAP credential (or swap the trigger for a Gmail Trigger), n8n env BOT_BASE_URL and BOT_CSAT_SECRET (= bot CSAT_WEBHOOK_SECRET). The bot checks the sender matches the ticket email, records once, and returns 422 for unclear replies (neverError keeps the workflow running)."
+  }
+]

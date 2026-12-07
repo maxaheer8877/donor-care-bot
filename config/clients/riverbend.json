@@ -1,0 +1,39 @@
+{
+  "client_id": "riverbend",
+  "org_name": "Riverbend Community Pantry",
+  "bot_name": "Sam",
+  "greeting": "Hi, I'm Sam from Riverbend Community Pantry. How can I help with your gift today?",
+  "primary_color": "#1F5E3B",
+  "accent_color": "#E0A526",
+  "position": "bottom-left",
+  "logo_url": "",
+  "show_powered_by": true,
+  "timezone": "America/Chicago",
+  "business_hours": { "days": [1, 2, 3, 4], "start": 10, "end": 16 },
+  "major_gift_threshold": 2500,
+  "retention_days": 60,
+  "dcm": { "name": "Donor Relations", "email": "donors@riverbend.example.net", "slack_webhook_env": "RIVERBEND_SLACK_WEBHOOK" },
+  "backup": { "name": "Director", "email": "director@riverbend.example.net" },
+  "allowed_domains": ["riverbend.example.net"],
+  "quick_replies": ["My receipt", "Change my monthly gift", "Donate food", "Talk to a person"],
+  "_note": "Second FICTIONAL sample client (Day 9) to prove multi-client: own links, KB, QA set (config/qa/riverbend.json), DCM, hours, time zone. Not a real organisation.",
+  "arabic_enabled": false,
+  "links": {
+    "portal_fru": { "title": "Open my giving account", "url": "https://give.riverbend.example.net/account", "summary": "Giving account: history, receipts, monthly gift" },
+    "donate": { "title": "Give now", "url": "https://riverbend.example.net/give", "summary": "Online gift page" },
+    "food_drive": { "title": "Food drop-off times", "url": "https://riverbend.example.net/drop-off", "summary": "Where and when to drop off food" },
+    "volunteer": { "title": "Volunteer shifts", "url": "https://riverbend.example.net/volunteer", "summary": "Volunteer sign-up" },
+    "faq": { "title": "Giving FAQ", "url": "https://riverbend.example.net/faq", "summary": "Tax and receipts FAQ" },
+    "contact": { "title": "Contact us", "url": "https://riverbend.example.net/contact", "summary": "Contact page" },
+    "preferences": { "title": "Email preferences", "url": "https://riverbend.example.net/email-preferences", "summary": "Unsubscribe" }
+  },
+  "kb": [
+    { "id": "receipt", "intent": "receipt", "keywords": ["receipt", "tax summary", "annual statement", "year end"], "answer": "You can download your receipts and year-end summary from your giving account.", "link": "portal" },
+    { "id": "recurring_change", "intent": "recurring_change", "keywords": ["monthly", "recurring", "pause", "cancel", "change amount"], "answer": "You can pause, change or cancel your monthly gift yourself in your giving account.", "link": "portal" },
+    { "id": "payment_failed", "intent": "payment_failed", "keywords": ["declined", "failed", "payment problem", "card not working"], "answer": "Declines usually come from a billing address mismatch, a bank limit or an expired card. Please check those and try again.", "link": "donate" },
+    { "id": "food_drive", "intent": "general", "keywords": ["donate food", "drop off", "drop-off", "canned", "food drive", "groceries"], "answer": "We welcome food donations. Here are our drop-off times and the items we need most.", "link": "food_drive" },
+    { "id": "volunteer", "intent": "general", "keywords": ["volunteer", "shift", "help out", "get involved"], "answer": "You can pick a volunteer shift here.", "link": "volunteer" },
+    { "id": "tax", "intent": "tax", "keywords": ["tax deductible", "tax-deductible", "ein", "deduct"], "answer": "Our giving FAQ covers tax deductibility and our registration details.", "link": "faq" },
+    { "id": "unsubscribe", "intent": "unsubscribe", "keywords": ["unsubscribe", "stop emails", "too many emails", "opt out"], "answer": "You can unsubscribe or choose which emails you get here.", "link": "preferences" }
+  ]
+}

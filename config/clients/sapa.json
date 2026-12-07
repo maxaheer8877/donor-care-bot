@@ -1,0 +1,1411 @@
+{
+  "client_id": "sapa",
+  "org_name": "SAPA",
+  "bot_name": "GiveMate",
+  "greeting": "Hi, I'm GiveMate, SAPA's assistant. I can tell you about SAPA's work in Sudan, or help with a donation, receipt or monthly gift. What would you like to know?",
+  "primary_color": "#333333",
+  "accent_color": "#E97B30",
+  "position": "bottom-right",
+  "logo_url": "",
+  "show_powered_by": true,
+  "timezone": "America/Chicago",
+  "business_hours": {
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "start": 9,
+    "end": 17
+  },
+  "major_gift_threshold": 5000,
+  "retention_days": 90,
+  "dcm": {
+    "name": "Donor Care (TEST: Ahmed)",
+    "email": "ahmed@aeonlahore.com",
+    "slack_webhook_env": "SAPA_SLACK_WEBHOOK"
+  },
+  "backup": {
+    "name": "Backup (TEST: Ahmed)",
+    "email": "ahmed@aeonlahore.com"
+  },
+  "allowed_domains": [
+    "app.joinit.com",
+    "sapa-usa.org"
+  ],
+  "quick_replies": [
+    "About SAPA",
+    "My receipt",
+    "Change my monthly gift",
+    "Talk to a person"
+  ],
+  "arabic_enabled": false,
+  "_note": "TEST setup for Ahmed (2026-11-12). Links and facts taken from sapa-usa.org public pages on 2026-11-12. DCM + backup = Ahmed's email for testing only; swap to SAPA's donor care contacts before SAPA's trial. TO-VERIFY with SAPA: colours, office hours, which Donor Portal settings SAPA has switched on (pause, edit profile), refund/receipt wording, whether they use LaunchGood.",
+  "links": {
+    "portal_fru": {
+      "title": "Open my SAPA Donor Portal",
+      "url": "https://portal.sapa-usa.org/login",
+      "summary": "Fundraise Up Donor Portal: history, receipts (incl. annual), recurring plan changes, payment method, profile"
+    },
+    "donate": {
+      "title": "Donate to SAPA",
+      "url": "https://sapa-usa.org/sapa-hope-for-sudan/",
+      "summary": "Main donation page"
+    },
+    "zakat": {
+      "title": "Give Zakat",
+      "url": "https://sapa-usa.org/zakat/",
+      "summary": "Zakat giving page"
+    },
+    "zakat_calc": {
+      "title": "Zakat calculator",
+      "url": "https://sapa-usa.org/zakat-calculator/",
+      "summary": "Zakat calculator"
+    },
+    "sadaqah": {
+      "title": "Give Sadaqah",
+      "url": "https://sapa-usa.org/sadaqah/",
+      "summary": "Sadaqah page"
+    },
+    "fidyah": {
+      "title": "Fidyah",
+      "url": "https://sapa-usa.org/fidyah/",
+      "summary": "Fidyah page"
+    },
+    "kaffarah": {
+      "title": "Kaffarah",
+      "url": "https://sapa-usa.org/kaffarah/",
+      "summary": "Kaffarah page"
+    },
+    "programs": {
+      "title": "Our programs",
+      "url": "https://sapa-usa.org/projects/",
+      "summary": "Healthcare, hunger relief, WASH, training"
+    },
+    "financials": {
+      "title": "Annual reports",
+      "url": "https://sapa-usa.org/sapa-annual-reports/",
+      "summary": "Annual reports and financials"
+    },
+    "about": {
+      "title": "Our story",
+      "url": "https://sapa-usa.org/our-story/",
+      "summary": "About SAPA"
+    },
+    "matching": {
+      "title": "Gift matching",
+      "url": "https://sapa-usa.org/donation-matching/",
+      "summary": "Employer gift matching"
+    },
+    "fundraiser": {
+      "title": "Start a fundraiser",
+      "url": "https://sapa-usa.org/campaign/sapa-fundraising-campaign/",
+      "summary": "Peer-to-peer fundraising"
+    },
+    "volunteer": {
+      "title": "Volunteer with SAPA",
+      "url": "https://sapa-usa.org/volunteer-signup/",
+      "summary": "Volunteer sign-up"
+    },
+    "emt": {
+      "title": "Medical mission sign-up",
+      "url": "https://sapa-usa.org/medical-mission-volunteers-signup/",
+      "summary": "Emergency Medical Teams volunteers"
+    },
+    "newsletter": {
+      "title": "Newsletter",
+      "url": "https://sapa-usa.org/sapa-newsletter/",
+      "summary": "Newsletter"
+    },
+    "contact": {
+      "title": "Contact SAPA",
+      "url": "https://sapa-usa.org/contact-us/",
+      "summary": "Contact page"
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "url": "https://sapa-usa.org/privacy-policy/",
+      "summary": "Privacy policy"
+    },
+    "impact": {
+      "title": "SAPA Annual Report 2025",
+      "url": "https://sapa-usa.org/sapa-annual-reports/",
+      "summary": "Annual reports and 2025 impact"
+    },
+    "healthcare": {
+      "title": "Healthcare & Emergency",
+      "url": "https://sapa-usa.org/healthcare-emergency-services/",
+      "summary": "Medical aid and emergency response"
+    },
+    "hunger": {
+      "title": "Sudan Hunger Relief",
+      "url": "https://sapa-usa.org/hunger-relief-program/",
+      "summary": "Food security"
+    },
+    "wash": {
+      "title": "Clean water (WASH)",
+      "url": "https://sapa-usa.org/wash/",
+      "summary": "Water, sanitation, hygiene"
+    },
+    "founders": {
+      "title": "Board & leadership",
+      "url": "https://sapa-usa.org/bod-executive/",
+      "summary": "Board and executives"
+    },
+    "zakat_nisab": {
+      "title": "What is Nisab?",
+      "url": "https://sapa-usa.org/zakat-nisab/",
+      "summary": "Nisab thresholds"
+    },
+    "zakat_eligibility": {
+      "title": "Who can receive Zakat",
+      "url": "https://sapa-usa.org/who-is-eligible-for-zakat/",
+      "summary": "Eight categories"
+    },
+    "zakat_vs_sadaqah": {
+      "title": "Zakat vs Sadaqah",
+      "url": "https://sapa-usa.org/difference-between-zakat-and-sadaqah/",
+      "summary": "Differences"
+    },
+    "sadaqah_jariyah": {
+      "title": "Sadaqah Jariyah",
+      "url": "https://sapa-usa.org/sadaqah-jariyah/",
+      "summary": "Ongoing charity"
+    },
+    "zakat_tax": {
+      "title": "Zakat and tax deductions",
+      "url": "https://sapa-usa.org/zakat-and-tax-deductions/",
+      "summary": "Blog: Zakat and US tax"
+    },
+    "fidyah_kaffarah": {
+      "title": "Fidyah vs Kaffarah",
+      "url": "https://sapa-usa.org/understanding-fidya-and-kaffarah/",
+      "summary": "Differences"
+    },
+    "blogs": {
+      "title": "Latest updates and blogs",
+      "url": "https://sapa-usa.org/blogs/",
+      "summary": "News and updates"
+    },
+    "corporate": {
+      "title": "Corporate philanthropy",
+      "url": "https://sapa-usa.org/corporate-philanthropy/",
+      "summary": "Company giving"
+    },
+    "careers": {
+      "title": "Careers at SAPA",
+      "url": "https://sapa-usa.org/careers/",
+      "summary": "Jobs"
+    },
+    "membership": {
+      "title": "SAPA membership",
+      "url": "https://app.joinit.com/o/sudanese-american-physicians-association",
+      "summary": "Join or log in (SAPA's member platform)"
+    },
+    "ramadan": {
+      "title": "Ramadan giving",
+      "url": "https://sapa-usa.org/ramadan/",
+      "summary": "Ramadan, Zakat al-Fitr"
+    }
+  },
+  "kb": [
+    {
+      "id": "history",
+      "intent": "history",
+      "keywords": [
+        "history",
+        "past donations",
+        "how much have i given",
+        "donation record",
+        "statement",
+        "see my donations",
+        "view my donations",
+        "show my donations",
+        "all my donations",
+        "list of my donations",
+        "my donations so far"
+      ],
+      "answer": "Sure! You can see every gift you've made in the SAPA Donor Portal. Here's how:",
+      "link": "portal",
+      "steps": [
+        "Open the SAPA Donor Portal (button below), enter the email you donated with and click \"Get login link\".",
+        "Open the login email (check spam) and click the link. It works for 24 hours.",
+        "Open Donation history to see every one-time and monthly gift."
+      ]
+    },
+    {
+      "id": "receipt",
+      "intent": "receipt",
+      "keywords": [
+        "receipt",
+        "tax summary",
+        "annual statement",
+        "tax letter",
+        "year end",
+        "year-end"
+      ],
+      "answer": "Sure, I can help you find your receipts! They're all in the SAPA Donor Portal, including a yearly summary for your taxes. Here's how to get them:",
+      "link": "portal",
+      "steps": [
+        "Open the SAPA Donor Portal (button below), enter the email you donated with and click \"Get login link\".",
+        "Open the login email (check spam) and click the link. It works for 24 hours.",
+        "Open Receipts (on a phone, tap the menu icon at the top right first).",
+        "Click the download icon next to a gift, or \"Download all receipts\" and pick the year for your annual summary."
+      ]
+    },
+    {
+      "id": "recurring_change",
+      "intent": "recurring_change",
+      "keywords": [
+        "monthly",
+        "recurring",
+        "change amount",
+        "pause",
+        "cancel",
+        "stop my donation",
+        "stop donating",
+        "subscription"
+      ],
+      "answer": "Of course. You can change, pause or cancel your monthly gift yourself in the SAPA Donor Portal, and it only takes a minute. Here's what to do:",
+      "link": "portal",
+      "steps": [
+        "Open the SAPA Donor Portal (button below), enter the email you donated with and click \"Get login link\". Then open the link from your email.",
+        "Find your monthly plan and click \"View details\".",
+        "Click Edit to change the amount or the next payment date, then Save.",
+        "To take a break, click \"Cancel recurring donation\" and choose a pause of 1 to 12 months. To stop completely, choose \"Just cancel my donation\" and confirm."
+      ]
+    },
+    {
+      "id": "update_details",
+      "intent": "update_details",
+      "keywords": [
+        "update card",
+        "new card",
+        "change card",
+        "expired card",
+        "update address",
+        "change email",
+        "update email",
+        "change my email",
+        "update my email",
+        "my email address",
+        "change my card",
+        "update my card",
+        "credit card",
+        "change my credit card",
+        "new credit card",
+        "update payment method",
+        "change payment method",
+        "update my payment method"
+      ],
+      "answer": "Sure, I'll walk you through it. You can update the card for your monthly gift, and your contact details, in the SAPA Donor Portal:",
+      "link": "portal",
+      "steps": [
+        "Open the SAPA Donor Portal (button below), enter the email you donated with and click \"Get login link\". Then open the link from your email.",
+        "Find your monthly plan and click \"View details\".",
+        "Click Edit, then \"Payment method\", and add or choose a card.",
+        "Save. For name, email, phone or address, use your Profile page."
+      ]
+    },
+    {
+      "id": "gift_status",
+      "intent": "gift_status",
+      "keywords": [
+        "go through",
+        "went through",
+        "did my donation",
+        "didn't get a receipt",
+        "no receipt",
+        "confirm my donation",
+        "was i charged"
+      ],
+      "answer": "Let's check that for you. Right after a gift, we send a thank-you email with your receipt, so please check your inbox and spam folder first. Every gift also shows in the SAPA Donor Portal under Donation history. If you can't find it in either, just let me know and I'll pass it to our team.",
+      "link": "portal"
+    },
+    {
+      "id": "payment_failed",
+      "intent": "payment_failed",
+      "keywords": [
+        "declined",
+        "failed",
+        "error",
+        "won't go through",
+        "payment problem",
+        "card not working"
+      ],
+      "answer": "Sorry about that, that's frustrating! Card declines usually come from a billing address that doesn't match, a daily bank limit or an expired card. Could you check those and try again? Another card or payment method often works too.",
+      "link": "donate"
+    },
+    {
+      "id": "donate",
+      "intent": "general",
+      "keywords": [
+        "how do i donate",
+        "how can i donate",
+        "make a donation",
+        "give online",
+        "donate now",
+        "where can i donate",
+        "how do i donate?",
+        "ways to give"
+      ],
+      "answer": "Thank you for wanting to give! You can donate securely online here, and you can choose one-time or monthly.",
+      "link": "donate",
+      "suggest": [
+        "Give Zakat",
+        "Gift matching",
+        "Our impact"
+      ]
+    },
+    {
+      "id": "zakat",
+      "intent": "zakat",
+      "keywords": [
+        "zakat",
+        "zakah",
+        "zakat al-maal",
+        "zakat al maal",
+        "what is zakat",
+        "pay zakat",
+        "give zakat",
+        "pay my zakat"
+      ],
+      "answer": "Zakat is the obligatory annual charity and one of the Five Pillars of Islam. For a ruling on your own situation, please ask a scholar you trust.",
+      "link": "zakat",
+      "points": [
+        "Who pays: Muslims whose wealth is above the nisab threshold.",
+        "How much: typically 2.5% of eligible wealth held for a full lunar year.",
+        "What counts: savings, investments, gold, silver, business inventory and certain property.",
+        "Who receives it: eight categories named in the Qur'an, such as the poor and the needy."
+      ],
+      "more_links": [
+        "zakat_calc"
+      ],
+      "suggest": [
+        "How much Zakat do I owe?",
+        "What is nisab?",
+        "Who can receive Zakat?",
+        "Zakat vs Sadaqah"
+      ]
+    },
+    {
+      "id": "zakat_calc",
+      "intent": "zakat",
+      "keywords": [
+        "calculate zakat",
+        "zakat calculator",
+        "how much zakat",
+        "zakat do i owe",
+        "zakat i owe",
+        "how do i calculate",
+        "work out my zakat",
+        "how much do i owe"
+      ],
+      "answer": "Zakat is usually 2.5% of the eligible wealth you've held for a lunar year, once it's above the nisab. SAPA's calculator works it out for you. For a ruling on your own situation, please ask a scholar you trust.",
+      "link": "zakat_calc",
+      "points": [
+        "Add up: savings, investments, gold, silver and business inventory.",
+        "Check: whether the total is above the nisab (the calculator uses a current value).",
+        "Calculate: 2.5% of that total. Already paid some in advance? The calculator lets you subtract it."
+      ],
+      "more_links": [
+        "zakat_nisab",
+        "zakat"
+      ],
+      "suggest": [
+        "What is nisab?",
+        "Who can receive Zakat?",
+        "Give Zakat"
+      ]
+    },
+    {
+      "id": "sadaqah",
+      "intent": "general",
+      "keywords": [
+        "sadaqah",
+        "sadaqa",
+        "sadqa",
+        "sadqah",
+        "khairat",
+        "khayrat",
+        "voluntary charity",
+        "charity in islam",
+        "give sadaqah",
+        "give charity",
+        "charity in islam"
+      ],
+      "answer": "Sadaqah is voluntary charity given sincerely, with no set amount or time. Many people also call this khairat.",
+      "link": "sadaqah",
+      "points": [
+        "Any amount: there is no minimum or maximum.",
+        "Examples from SAPA: $50 feeds a family for a month, $200 covers a child's immunization and nutrition, $500 supports emergency and famine relief.",
+        "Beyond money: kind acts and volunteering your skills are Sadaqah too."
+      ],
+      "more_links": [
+        "sadaqah_jariyah",
+        "zakat_vs_sadaqah"
+      ],
+      "suggest": [
+        "Sadaqah Jariyah",
+        "Zakat vs Sadaqah",
+        "How do I donate?"
+      ]
+    },
+    {
+      "id": "fidyah",
+      "intent": "general",
+      "keywords": [
+        "fidyah",
+        "fidya",
+        "fidiya",
+        "missed fasts",
+        "can't fast",
+        "cannot fast",
+        "unable to fast",
+        "too sick to fast"
+      ],
+      "answer": "Fidyah is for people who can't fast in Ramadan and can't make the fasts up later, for example because of long-term illness or old age. For a ruling on your own situation, please ask a scholar you trust.",
+      "link": "fidyah",
+      "points": [
+        "Amount: SAPA lists $15 per missed fast in the U.S.",
+        "What it does: provides meals for people in need."
+      ],
+      "more_links": [
+        "fidyah_kaffarah"
+      ],
+      "suggest": [
+        "Kaffarah",
+        "Fidyah vs Kaffarah"
+      ]
+    },
+    {
+      "id": "kaffarah",
+      "intent": "general",
+      "keywords": [
+        "kaffarah",
+        "kaffara",
+        "kafara",
+        "broken fast",
+        "broke my fast",
+        "broke a fast",
+        "intentionally broke"
+      ],
+      "answer": "Kaffarah is due when a fast in Ramadan is broken on purpose without a valid reason. If you can't fast 60 days in a row instead, it's paid by feeding 60 people in need. For a ruling on your own situation, please ask a scholar you trust.",
+      "link": "kaffarah",
+      "points": [
+        "Amount: SAPA lists $900 per broken fast in the U.S. for 2026 (two meals each for 60 people). Please confirm the amount on the page before paying.",
+        "Also needed: sincere repentance and making up the missed fast."
+      ],
+      "more_links": [
+        "fidyah_kaffarah"
+      ],
+      "suggest": [
+        "Fidyah",
+        "Fidyah vs Kaffarah"
+      ]
+    },
+    {
+      "id": "tax",
+      "intent": "tax",
+      "keywords": [
+        "tax deductible",
+        "tax-deductible",
+        "501",
+        "ein",
+        "tax id",
+        "deduct",
+        "nonprofit status",
+        "tax-deductible?",
+        "is my gift tax-deductible"
+      ],
+      "answer": "SAPA is a 501(c)(3) nonprofit, EIN 83-3464851. Donations are tax-deductible to the extent allowed by law.",
+      "link": "financials",
+      "suggest": [
+        "Can I trust SAPA?",
+        "How do I donate?"
+      ]
+    },
+    {
+      "id": "where_money",
+      "intent": "general",
+      "keywords": [
+        "where does my money",
+        "where does the money",
+        "how is it used",
+        "programs",
+        "sapa's programs",
+        "what do you do",
+        "projects",
+        "what does my donation do"
+      ],
+      "answer": "SAPA runs four main programs.",
+      "link": "programs",
+      "suggest": [
+        "Healthcare & medical aid",
+        "Hunger relief",
+        "Clean water",
+        "Our impact"
+      ],
+      "points": [
+        "Healthcare & Emergency: mobile clinics, hospital support and rapid response.",
+        "Hunger Relief: food for families and malnutrition screening for children.",
+        "Clean water (WASH): water, sanitation and hygiene.",
+        "Training: education and career support for physicians."
+      ],
+      "more_links": [
+        "healthcare",
+        "hunger",
+        "wash"
+      ]
+    },
+    {
+      "id": "financials",
+      "intent": "general",
+      "keywords": [
+        "financials",
+        "audit",
+        "audited",
+        "how much goes to"
+      ],
+      "answer": "SAPA's annual reports and financial statements are published here.",
+      "link": "financials"
+    },
+    {
+      "id": "about",
+      "intent": "general",
+      "keywords": [
+        "who are you",
+        "about us",
+        "about sapa",
+        "tell me about sapa",
+        "what is sapa",
+        "what does sapa do",
+        "introduce",
+        "who is sapa",
+        "stand for",
+        "sapa stand",
+        "how long",
+        "founded",
+        "when was sapa",
+        "since when",
+        "been around"
+      ],
+      "answer": "SAPA is the Sudanese American Physicians Association, a U.S. nonprofit founded in 2019 by doctors of Sudanese descent.",
+      "link": "about",
+      "suggest": [
+        "SAPA's programs",
+        "Our impact",
+        "Can I trust SAPA?",
+        "How do I donate?"
+      ],
+      "points": [
+        "What it does: brings healthcare, emergency medical aid, food and clean water to communities in Sudan.",
+        "Who runs it: physicians and medical professionals in the U.S.",
+        "Status: 501(c)(3) nonprofit based in Dallas, Texas."
+      ],
+      "more_links": [
+        "programs",
+        "impact"
+      ]
+    },
+    {
+      "id": "matching",
+      "intent": "general",
+      "keywords": [
+        "matching gift",
+        "employer match",
+        "company match",
+        "match my donation",
+        "gift matching",
+        "through my company",
+        "through my employer",
+        "my company match"
+      ],
+      "answer": "Many employers match gifts. You can check yours here.",
+      "link": "matching"
+    },
+    {
+      "id": "fundraiser",
+      "intent": "general",
+      "keywords": [
+        "start a fundraiser",
+        "fundraise",
+        "fundraising page",
+        "run a campaign"
+      ],
+      "answer": "You can start your own fundraiser for SAPA here.",
+      "link": "fundraiser"
+    },
+    {
+      "id": "volunteer",
+      "intent": "general",
+      "keywords": [
+        "volunteer",
+        "help out"
+      ],
+      "answer": "You can sign up to volunteer with SAPA here.",
+      "link": "volunteer"
+    },
+    {
+      "id": "emt",
+      "intent": "general",
+      "keywords": [
+        "medical mission",
+        "emergency medical team",
+        "doctor volunteer",
+        "physician volunteer",
+        "go to sudan"
+      ],
+      "answer": "Medical professionals can sign up for SAPA's Emergency Medical Teams here.",
+      "link": "emt"
+    },
+    {
+      "id": "unsubscribe",
+      "intent": "unsubscribe",
+      "keywords": [
+        "unsubscribe",
+        "stop emails",
+        "too many emails",
+        "opt out"
+      ],
+      "answer": "You can use the unsubscribe link at the bottom of any SAPA email. You can also sign up for or manage the newsletter here.",
+      "link": "newsletter"
+    },
+    {
+      "id": "contact",
+      "intent": "general",
+      "keywords": [
+        "phone number",
+        "contact",
+        "contact you",
+        "call you",
+        "mailing address",
+        "office address",
+        "located",
+        "where are you based",
+        "headquarters",
+        "your address"
+      ],
+      "answer": "Sure! SAPA is based in Dallas, Texas. You can reach the team by phone or email through the contact page.",
+      "link": "contact"
+    },
+    {
+      "id": "mission",
+      "intent": "general",
+      "keywords": [
+        "mission",
+        "vision",
+        "goal",
+        "purpose",
+        "why does sapa exist"
+      ],
+      "answer": "SAPA's mission has three parts.",
+      "link": "about",
+      "suggest": [
+        "SAPA's programs",
+        "Our impact",
+        "Who leads SAPA?"
+      ],
+      "points": [
+        "Care in Sudan: expanding healthcare access and humanitarian aid.",
+        "Medical education: advancing training for doctors.",
+        "Professionals in the U.S.: empowering Sudanese healthcare professionals."
+      ],
+      "more_links": [
+        "programs"
+      ]
+    },
+    {
+      "id": "impact",
+      "intent": "general",
+      "keywords": [
+        "impact",
+        "results",
+        "achievements",
+        "how many patients",
+        "what have you done",
+        "track record",
+        "annual report"
+      ],
+      "answer": "Here's what SAPA achieved in Sudan in 2025, from its annual report.",
+      "link": "impact",
+      "suggest": [
+        "SAPA's programs",
+        "Can I trust SAPA?",
+        "How do I donate?"
+      ],
+      "points": [
+        "Patients served: 700,000+",
+        "Mobile clinics deployed: 250",
+        "Health facilities supported: 95",
+        "Children screened for malnutrition: 300,000",
+        "Children under 5 vaccinated: 90,000+"
+      ],
+      "more_links": [
+        "programs"
+      ]
+    },
+    {
+      "id": "trust",
+      "intent": "general",
+      "keywords": [
+        "trust",
+        "legit",
+        "legitimate",
+        "scam check",
+        "is sapa real",
+        "charity navigator",
+        "transparent",
+        "transparency",
+        "accountable",
+        "registered charity",
+        "are you a charity",
+        "real charity",
+        "legit charity"
+      ],
+      "answer": "Yes. SAPA is a registered, transparent nonprofit.",
+      "link": "financials",
+      "suggest": [
+        "Our impact",
+        "Who leads SAPA?",
+        "Is my gift tax-deductible?"
+      ],
+      "points": [
+        "Status: 501(c)(3) nonprofit, EIN 83-3464851, tax-exempt since 2019.",
+        "Reporting: annual reports, tax return and audited financial statements are published online.",
+        "Leadership: the board and executive team are listed publicly."
+      ],
+      "more_links": [
+        "founders"
+      ]
+    },
+    {
+      "id": "leadership",
+      "intent": "general",
+      "keywords": [
+        "who leads",
+        "who runs",
+        "leadership",
+        "board",
+        "executives",
+        "founders",
+        "founding members",
+        "who leads sapa"
+      ],
+      "answer": "SAPA is led by a board of directors and an executive team of physicians and professionals. You can see who they are here.",
+      "link": "founders",
+      "suggest": [
+        "About SAPA",
+        "Can I trust SAPA?"
+      ]
+    },
+    {
+      "id": "healthcare",
+      "intent": "general",
+      "keywords": [
+        "healthcare & medical aid",
+        "healthcare and medical aid",
+        "healthcare program",
+        "mobile clinics",
+        "medical aid",
+        "hospitals",
+        "hospital",
+        "health care"
+      ],
+      "answer": "SAPA's Healthcare & Emergency program delivers life-saving medical care in Sudan.",
+      "link": "healthcare",
+      "suggest": [
+        "Hunger relief",
+        "Clean water",
+        "Our impact",
+        "How do I donate?"
+      ],
+      "points": [
+        "Mobile clinics: bringing doctors to communities that have none.",
+        "Hospitals: support for health facilities, supplies and equipment.",
+        "Emergencies: rapid response to outbreaks and crises."
+      ],
+      "more_links": [
+        "donate"
+      ]
+    },
+    {
+      "id": "hunger",
+      "intent": "general",
+      "keywords": [
+        "hunger relief",
+        "hunger",
+        "food",
+        "famine",
+        "malnutrition",
+        "meals"
+      ],
+      "answer": "SAPA's Sudan Hunger Relief program helps families facing hunger.",
+      "link": "hunger",
+      "suggest": [
+        "Healthcare & medical aid",
+        "Clean water",
+        "How do I donate?"
+      ],
+      "points": [
+        "Food support: meals and resources for families in need.",
+        "Children: screening for malnutrition so children can get treatment."
+      ],
+      "more_links": [
+        "donate"
+      ]
+    },
+    {
+      "id": "wash",
+      "intent": "general",
+      "keywords": [
+        "clean water",
+        "wash program",
+        "water",
+        "sanitation",
+        "hygiene"
+      ],
+      "answer": "SAPA's WASH program brings clean water, sanitation and hygiene to communities in Sudan.",
+      "link": "wash",
+      "suggest": [
+        "Healthcare & medical aid",
+        "Hunger relief",
+        "How do I donate?"
+      ],
+      "points": [
+        "Why it matters: clean water helps prevent disease outbreaks like cholera."
+      ],
+      "more_links": [
+        "donate"
+      ]
+    },
+    {
+      "id": "nisab",
+      "intent": "zakat",
+      "keywords": [
+        "nisab",
+        "nisaab",
+        "zakat threshold",
+        "minimum for zakat",
+        "what is nisab"
+      ],
+      "answer": "Nisab is the minimum wealth you must have before Zakat is due. For a ruling on your own situation, please ask a scholar you trust.",
+      "points": [
+        "Gold standard: 87.48 g of gold, or its cash value.",
+        "Silver standard: 612.36 g of silver, or its cash value.",
+        "Which to use: many scholars recommend the silver standard, because its lower value means more help reaches the poor.",
+        "Today's value: gold and silver prices change, so use SAPA's calculator."
+      ],
+      "link": "zakat_nisab",
+      "more_links": [
+        "zakat_calc"
+      ],
+      "suggest": [
+        "How much Zakat do I owe?",
+        "Who can receive Zakat?"
+      ]
+    },
+    {
+      "id": "zakat_eligibility",
+      "intent": "zakat",
+      "keywords": [
+        "who can receive zakat",
+        "zakat recipients",
+        "eligible for zakat",
+        "zakat eligible",
+        "eight categories",
+        "is sapa zakat eligible",
+        "zakat to sapa",
+        "does sapa accept zakat",
+        "zakat go to",
+        "zakat to sudan",
+        "zakat for sudan",
+        "zakat used for"
+      ],
+      "answer": "The Qur'an (9:60) names eight groups who can receive Zakat. SAPA accepts Zakat and uses it for aid in Sudan such as hunger relief and clean water. You can mark your gift as Zakat when you give.",
+      "points": [
+        "The poor and the needy",
+        "Debtors who can't repay",
+        "Zakat administrators",
+        "Those whose hearts are to be reconciled",
+        "Those in bondage, in the cause of Allah, and travellers in need"
+      ],
+      "link": "zakat_eligibility",
+      "more_links": [
+        "zakat"
+      ],
+      "suggest": [
+        "Give Zakat",
+        "How much Zakat do I owe?",
+        "Talk to a person"
+      ]
+    },
+    {
+      "id": "zakat_vs_sadaqah",
+      "intent": "zakat",
+      "keywords": [
+        "difference between zakat and sadaqah",
+        "zakat vs sadaqah",
+        "zakat or sadaqah",
+        "zakat and sadaqah"
+      ],
+      "answer": "Both are charity, but they work differently.",
+      "points": [
+        "Zakat: obligatory, once a year, 2.5% of wealth above the nisab, for eight defined groups.",
+        "Sadaqah: voluntary, any amount, any time, for anyone in need, and can be non-monetary like kind acts or service."
+      ],
+      "link": "zakat_vs_sadaqah",
+      "more_links": [
+        "zakat",
+        "sadaqah"
+      ],
+      "suggest": [
+        "Give Sadaqah",
+        "Give Zakat"
+      ]
+    },
+    {
+      "id": "sadaqah_jariyah",
+      "intent": "general",
+      "keywords": [
+        "sadaqah jariyah",
+        "sadaqa jariya",
+        "sadqa jariya",
+        "ongoing charity",
+        "continuous charity",
+        "charity for my father",
+        "charity for my mother",
+        "on behalf of",
+        "for a deceased",
+        "charity in my name",
+        "charity on behalf",
+        "charity in memory",
+        "charity for my late",
+        "in memory of my",
+        "for my late",
+        "passed away",
+        "deceased",
+        "give charity on behalf",
+        "charity on behalf of"
+      ],
+      "answer": "Sadaqah Jariyah is ongoing charity whose benefit continues over time, including after a person has passed away.",
+      "points": [
+        "Clean water: wells through SAPA's WASH program.",
+        "Healthcare: equipping hospitals, clinics and maternal and newborn care.",
+        "Education: training doctors to serve their communities for years."
+      ],
+      "link": "sadaqah_jariyah",
+      "more_links": [
+        "wash",
+        "healthcare"
+      ],
+      "suggest": [
+        "Give Sadaqah",
+        "Clean water",
+        "How do I donate?"
+      ]
+    },
+    {
+      "id": "fidyah_vs_kaffarah",
+      "intent": "general",
+      "keywords": [
+        "fidyah vs kaffarah",
+        "difference between fidyah and kaffarah",
+        "fidyah or kaffarah",
+        "fidya and kaffara"
+      ],
+      "answer": "Both relate to Ramadan fasts, but they're for different situations.",
+      "points": [
+        "Fidyah: when you can't fast for a valid reason like illness or old age. SAPA lists $15 per missed fast.",
+        "Kaffarah: when a fast is broken on purpose without a valid reason. Fast 60 days, or feed 60 people. SAPA lists $900 per broken fast for 2026."
+      ],
+      "link": "fidyah_kaffarah",
+      "more_links": [
+        "fidyah",
+        "kaffarah"
+      ],
+      "suggest": [
+        "Fidyah",
+        "Kaffarah"
+      ]
+    },
+    {
+      "id": "zakat_tax",
+      "intent": "tax",
+      "keywords": [
+        "zakat tax",
+        "zakat tax deductible",
+        "is zakat deductible",
+        "deduct zakat",
+        "zakat deduction",
+        "zakat and taxes",
+        "deduct my zakat",
+        "zakat from taxes",
+        "zakat from my taxes",
+        "zakat on my taxes"
+      ],
+      "answer": "Yes. Zakat given to SAPA can be tax-deductible, because SAPA is a 501(c)(3) nonprofit. A deduction doesn't reduce the Zakat you owe.",
+      "points": [
+        "Receipts: keep your receipt. For a single gift of $250 or more you need the charity's written acknowledgment, which SAPA's receipt provides.",
+        "2026: people who don't itemize can deduct up to $1,000 in cash gifts ($2,000 if married filing jointly).",
+        "Advice: for your own situation, check with a tax professional."
+      ],
+      "link": "zakat_tax",
+      "more_links": [
+        "portal_fru"
+      ],
+      "suggest": [
+        "My receipt",
+        "How much Zakat do I owe?"
+      ]
+    },
+    {
+      "id": "give_monthly",
+      "intent": "general",
+      "keywords": [
+        "donate monthly",
+        "give monthly",
+        "monthly donation",
+        "set up a recurring",
+        "start a monthly",
+        "start a recurring",
+        "become a monthly",
+        "recurring donation",
+        "monthly donor",
+        "payment methods",
+        "payment options",
+        "pay with paypal",
+        "paypal",
+        "apple pay",
+        "google pay",
+        "pay by card",
+        "ways to pay"
+      ],
+      "answer": "Thank you! You can give once or set up a monthly gift on SAPA's secure donation page. Just choose \"Monthly\" before you enter your payment details, and you'll see all the payment options there.",
+      "link": "donate",
+      "suggest": [
+        "How do I donate?",
+        "Give Zakat",
+        "Can I trust SAPA?"
+      ]
+    },
+    {
+      "id": "children",
+      "intent": "general",
+      "keywords": [
+        "children",
+        "kids",
+        "child",
+        "orphans",
+        "orphan",
+        "babies",
+        "newborns",
+        "mothers"
+      ],
+      "answer": "Yes. Children and mothers are at the heart of SAPA's work in Sudan.",
+      "points": [
+        "Vaccinations: more than 90,000 children under five vaccinated in 2025.",
+        "Nutrition: 300,000 children screened for malnutrition in 2025.",
+        "Orphans: healthcare, including treatments and immunizations, for orphaned children.",
+        "Mothers and newborns: maternal and newborn care."
+      ],
+      "link": "programs",
+      "more_links": [
+        "impact",
+        "hunger"
+      ],
+      "suggest": [
+        "Hunger relief",
+        "Our impact",
+        "How do I donate?"
+      ]
+    },
+    {
+      "id": "sudan_crisis",
+      "intent": "general",
+      "keywords": [
+        "situation in sudan",
+        "crisis in sudan",
+        "what is happening in sudan",
+        "what's happening in sudan",
+        "war in sudan",
+        "conflict in sudan",
+        "darfur",
+        "khartoum",
+        "el geneina",
+        "sudan news"
+      ],
+      "answer": "Sudan is going through one of the world's worst humanitarian crises, with conflict, displacement, hunger and disease outbreaks. SAPA's doctors and teams are providing medical care, food and clean water on the ground.",
+      "link": "blogs",
+      "more_links": [
+        "programs",
+        "healthcare"
+      ],
+      "suggest": [
+        "How can I help?",
+        "SAPA's programs",
+        "Our impact"
+      ]
+    },
+    {
+      "id": "ways_to_help",
+      "intent": "general",
+      "keywords": [
+        "how can i help",
+        "ways to help",
+        "how can i support",
+        "help sudan",
+        "support sudan",
+        "get involved",
+        "make a difference",
+        "support sapa",
+        "how to help"
+      ],
+      "answer": "Thank you for wanting to help! There are a few ways to support SAPA's work in Sudan.",
+      "points": [
+        "Give: a one-time or monthly gift, Zakat or Sadaqah.",
+        "Volunteer: medical professionals can join SAPA's Emergency Medical Teams; others can sign up as volunteers.",
+        "Fundraise: start your own fundraiser and invite friends and family.",
+        "Double it: check whether your employer matches gifts."
+      ],
+      "link": "donate",
+      "more_links": [
+        "volunteer",
+        "fundraiser",
+        "matching"
+      ],
+      "suggest": [
+        "Give Zakat",
+        "Volunteer",
+        "Start a fundraiser"
+      ]
+    },
+    {
+      "id": "corporate",
+      "intent": "general",
+      "keywords": [
+        "corporate",
+        "company donation",
+        "business donation",
+        "company giving",
+        "as a business",
+        "our company",
+        "sponsor",
+        "sponsorship",
+        "corporate philanthropy",
+        "csr"
+      ],
+      "answer": "Thank you! Companies can support SAPA through donations, sponsorships and employee giving.",
+      "link": "corporate",
+      "more_links": [
+        "matching"
+      ],
+      "suggest": [
+        "Talk to a person",
+        "Gift matching"
+      ]
+    },
+    {
+      "id": "membership",
+      "intent": "general",
+      "keywords": [
+        "member",
+        "membership",
+        "become a member",
+        "join sapa",
+        "members login",
+        "member login",
+        "physician member",
+        "join as a doctor"
+      ],
+      "answer": "SAPA membership is for physicians and medical professionals of Sudanese descent. You can join or log in to your membership on SAPA's member platform.",
+      "link": "membership",
+      "suggest": [
+        "About SAPA",
+        "Medical missions"
+      ]
+    },
+    {
+      "id": "careers",
+      "intent": "general",
+      "keywords": [
+        "hiring",
+        "jobs",
+        "job",
+        "careers",
+        "career at sapa",
+        "work for sapa",
+        "vacancies",
+        "open positions",
+        "employment"
+      ],
+      "answer": "Thanks for your interest in working with SAPA! Open positions are listed on the careers page.",
+      "link": "careers",
+      "suggest": [
+        "Volunteer",
+        "About SAPA"
+      ]
+    },
+    {
+      "id": "portal_login",
+      "intent": "portal_access",
+      "keywords": [
+        "log into",
+        "log in to the donor",
+        "login to the donor",
+        "donor login",
+        "donor portal",
+        "sign in",
+        "sign into",
+        "login link",
+        "link expired",
+        "magic link",
+        "access my account",
+        "access my donor account",
+        "get into my account"
+      ],
+      "answer": "Sure, I'll help you get into your SAPA Donor Portal. It doesn't use a password; you sign in with a link we email you.",
+      "steps": [
+        "Open the SAPA Donor Portal using the button below.",
+        "Enter the email address you used to donate and click \"Get login link\".",
+        "Open the newest login email (check spam and promotions) and click the link within 24 hours.",
+        "Gave before? You can also choose \"Sign in with Google\" or Apple."
+      ],
+      "link": "portal_fru",
+      "suggest": [
+        "My receipt",
+        "Change my monthly gift",
+        "Talk to a person"
+      ]
+    },
+    {
+      "id": "dedication",
+      "intent": "general",
+      "keywords": [
+        "in someone's name",
+        "someone's name",
+        "in honor of",
+        "in honour of",
+        "dedicate",
+        "dedication",
+        "tribute",
+        "gift in the name",
+        "as a gift for"
+      ],
+      "answer": "Yes, you can! When you donate, you can dedicate your gift in honor or in memory of someone special.",
+      "link": "donate",
+      "more_links": [
+        "sadaqah_jariyah"
+      ],
+      "suggest": [
+        "Sadaqah Jariyah",
+        "How do I donate?"
+      ]
+    },
+    {
+      "id": "updates",
+      "intent": "general",
+      "keywords": [
+        "updates",
+        "newsletter",
+        "news",
+        "how my money is used",
+        "send updates",
+        "keep me updated",
+        "stay informed",
+        "reports on"
+      ],
+      "answer": "Yes. SAPA shares news from the field on its blog and in its newsletter, and publishes annual reports showing where donations go.",
+      "link": "newsletter",
+      "more_links": [
+        "blogs",
+        "impact"
+      ],
+      "suggest": [
+        "Our impact",
+        "Can I trust SAPA?"
+      ]
+    },
+    {
+      "id": "in_kind",
+      "intent": "general",
+      "keywords": [
+        "donate my car",
+        "donate a car",
+        "donate my vehicle",
+        "donate equipment",
+        "donate supplies",
+        "medical supplies",
+        "in-kind",
+        "in kind",
+        "donate items",
+        "donate clothes",
+        "donate goods"
+      ],
+      "answer": "Thank you for thinking of this! SAPA's online giving is for money gifts. For cars, equipment, medical supplies or other items, our Donor Care team can tell you what's possible.",
+      "link": "contact",
+      "suggest": [
+        "Talk to a person",
+        "How do I donate?"
+      ]
+    },
+    {
+      "id": "zakat_fitr",
+      "intent": "zakat",
+      "keywords": [
+        "zakat al fitr",
+        "zakat al-fitr",
+        "zakat ul fitr",
+        "zakatul fitr",
+        "fitrana",
+        "fitra",
+        "sadaqat al fitr",
+        "sadaqah al fitr",
+        "sadaqat ul fitr",
+        "fitr",
+        "al fitr",
+        "ul fitr",
+        "what is zakat al fitr",
+        "what is zakat ul fitr",
+        "how much is zakat al fitr"
+      ],
+      "answer": "Zakat al-Fitr (also called Sadaqat al-Fitr or Fitrana) is given during Ramadan, before the Eid al-Fitr prayer, so that families in need can also celebrate Eid. For the amount per person and your own situation, please check with a scholar you trust.",
+      "link": "ramadan",
+      "more_links": [
+        "zakat"
+      ],
+      "suggest": [
+        "Give Zakat",
+        "Fidyah",
+        "Talk to a person"
+      ]
+    }
+  ],
+  "donor_platform": "fundraiseup",
+  "portal_login_help": "The SAPA Donor Portal doesn't use a password. Instead, you sign in with a link we send to your email. Here's what to do:",
+  "channel_question": {
+    "text": "Sure, I can help with that! Just so I send you to the right place, how did you give?",
+    "quick_replies": [
+      "SAPA website",
+      "LaunchGood",
+      "Another way"
+    ]
+  },
+  "launchgood_text": "Thanks for letting me know! Gifts made on LaunchGood are processed and receipted by LaunchGood rather than SAPA's Donor Portal, so the quickest way is to log in to your LaunchGood account, or contact LaunchGood support for help with that gift.",
+  "portal_login_steps": [
+    "Open the SAPA Donor Portal using the button below.",
+    "Enter the email address you used to donate and click \"Get login link\".",
+    "Open the newest login email (check spam and promotions) and click the link within 24 hours.",
+    "Gave before? You can also choose \"Sign in with Google\" or Apple."
+  ],
+  "avatar_url": "/assets/givemate-192.png",
+  "action_color": "#E97B30",
+  "action_color_dark": "#BC5418",
+  "ink_color": "#151515",
+  "soft_color": "#F4F2F0",
+  "font_family": "Roboto",
+  "font_url": "https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap",
+  "_brand_note": "Colours from SAPA site screenshots (2026-11-13): orange #E97B30 (Donate button, active nav underline), text #151515, footer charcoal #333333, white. Orange is used for actions/accents; #BC5418 (darker SAPA orange, 4.75:1 with white) behind white text so send/submit buttons pass AA. User bubbles charcoal #333333 with white text (12.6:1). Font: Roboto."
+}
